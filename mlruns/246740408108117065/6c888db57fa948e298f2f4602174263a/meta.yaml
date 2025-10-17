@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/POOJITHA/desktop/ProjectPP/mlOps-churn/mlruns/246740408108117065/6c888db57fa948e298f2f4602174263a/artifacts
+end_time: 1759871835772
+entry_point_name: ''
+experiment_id: '246740408108117065'
+lifecycle_stage: active
+run_id: 6c888db57fa948e298f2f4602174263a
+run_name: XGBoost
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759871830945
+status: 3
+tags: []
+user_id: POOJITHA

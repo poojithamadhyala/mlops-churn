@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/POOJITHA/desktop/ProjectPP/mlOps-churn/mlruns/246740408108117065/models/m-330004b4a68e444183e49e8f03a967b5/artifacts
+creation_timestamp: 1759871836238
+experiment_id: '246740408108117065'
+last_updated_timestamp: 1759871839872
+model_id: m-330004b4a68e444183e49e8f03a967b5
+model_type: null
+name: model
+source_run_id: bd4b37a3141f4291aea45fb4c480cf06
+status: 2
+status_message: null

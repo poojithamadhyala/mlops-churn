@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/POOJITHA/desktop/ProjectPP/mlOps-churn/mlruns/246740408108117065/c14e5f72940048baac65798d0543cc0a/artifacts
+end_time: 1760399192674
+entry_point_name: ''
+experiment_id: '246740408108117065'
+lifecycle_stage: active
+run_id: c14e5f72940048baac65798d0543cc0a
+run_name: RandomForest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760399186240
+status: 3
+tags: []
+user_id: POOJITHA

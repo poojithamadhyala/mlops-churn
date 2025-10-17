@@ -1,0 +1,32 @@
+# Python cache and envs
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+
+# Data and heavy folders
+data/
+mlruns/
+models/
+notebooks/
+monitoring/
+
+# Docker and git stuff
+.git/
+.gitignore
+Dockerfile
+.dockerignore
+docker-compose*
+compose*.yaml
+
+# Other
+*.csv
+*.zip
+*.tar
+*.pkl
+*.db
+*.json
+*.log
+*.ipynb_checkpoints/

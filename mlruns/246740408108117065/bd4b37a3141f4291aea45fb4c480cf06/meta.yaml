@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/POOJITHA/desktop/ProjectPP/mlOps-churn/mlruns/246740408108117065/bd4b37a3141f4291aea45fb4c480cf06/artifacts
+end_time: 1759871839881
+entry_point_name: ''
+experiment_id: '246740408108117065'
+lifecycle_stage: active
+run_id: bd4b37a3141f4291aea45fb4c480cf06
+run_name: NeuralNet
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759871835778
+status: 3
+tags: []
+user_id: POOJITHA
